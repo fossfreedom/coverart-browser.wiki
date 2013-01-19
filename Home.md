@@ -13,7 +13,7 @@ Browse your coverart albums in Rhythmbox v2.96 and later
 
 Please look at our Doxygen documented code structure
 
- - http://fossfreedom.github.com/coverart-browser/annotated.html
+ - http://fossfreedom.github.com/coverart-browser/classes.html
 
 *How to install:*
 
