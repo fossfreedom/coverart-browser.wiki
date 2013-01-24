@@ -1,2 +1,59 @@
-
 # version history
+
+version 0.7 TBD
+
+ - TBD
+
+version 0.6 released Nov 30 2012
+
+ - Playlist support: display coverart from a playlist, queue & main library
+ - Playlist support: add albums and selected tracks from the coverart browser to playlists
+ - Ratings: update album and track ratings from easy-to-use Star visual object
+ - Sort & Search bar: optional display of these options on the left or right side of Rhythmbox panes
+ - Sort & Search bar: optional year and rating sort options
+ - Sort & Search bar: optional genre filter list
+ - Covers pane: simplified view showing album art first hiding initial search options until requested.
+ - Plugin Preferences: revamped the preferences dialog to tailor what your see and use.
+ - Plugin Preferences: both album and artist text under icons are ellipsized to save space
+ - Plugin Preferences: both album and artist text can use a user defined fixed font size
+
+version 0.5 released Oct 27 2012
+
+ - Tracks & Covers pane - display tracks for the selected album and built-in coverart web-search
+ - Drag & Drop coverart update support
+ - Display Album & Artist name under the cover
+ - Support for assigning track-rating and playing/queuing your favourite rated tracks
+ - Multiple album selection
+ - Double click playing of albums
+ - Sort covers by album name and artist, both in ascending and descending order
+ - Set the coverart size displayed in the main view
+ - Multiple user-configurable options to tailor what you see and use.
+ - Examine and change properties for an Album
+ - Examine and change properties for a track
+ - Optionally start in coverart view when rhythmbox starts
+
+version 0.4 release Sept 29 2012
+
+ - Filter your albums
+ - position of status bar text is configurable
+ - 32bit support now available
+ - icon-tooltip now show all the track artists for multi-artist albums
+ - automatic album focus when right-click an album to display album choices.
+
+version 0.3 release Sept 17 2012
+
+ - added language support
+ - added status bar
+
+version 0.2.1 release Sept 17 2012
+
+ - bugfix - fix double-click error
+
+version 0.2 release Sept 17 2012
+
+- add search capability
+- add right-click cover search
+
+version 0.1 release Sept 08 2012
+
+ - GTK3 port of code.google.com/p/rhythmbox-cover-art-browser
