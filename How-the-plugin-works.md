@@ -43,6 +43,8 @@
 
 Either double-click the picture or drag-and-drop to update the coverart for the selected album
 
+*tip* - https://github.com/fossfreedom/coverart-browser/wiki/How-to-find-great-coverart
+
 Tailor the search for album covers:
 
 ![Imgur](http://i.imgur.com/N7cy6.png)
@@ -124,6 +126,6 @@ Remember to raise an issue on GitHub if you want your custom genres wrapped up i
 
  New plugin (Edit - Plugins - CoverArt Embedded Cover Search).  When enabled, searches for cover images embedded in tracks within an album.
 
- *Tip* - untick the default Cover Art Search plugin if you only want to force the search for embedded covers. 
+ *Tip* - https://github.com/fossfreedom/coverart-browser/wiki/How-to-find-great-coverart
 
  - icon-tooltip shows all the track artists for multi-artist albums
