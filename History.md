@@ -1,8 +1,24 @@
 # version history
 
-version 0.7 TBD
+version 0.7 Jan 27 2013
 
- - TBD
+ - find & display embedded covers in MP3, M4A, FLAC & Ogg files
+ - Optional coverart search from Discogs internet service
+ - new filter by decade
+ - configurable shadow effect behind cover display
+ - Iconised filter & sort buttons that change icon depending upon option chosen
+ - popup menu selection for filters
+ - brand new icons designed explicitly to the coverart browser plugin
+ - one click open and close track view for a cover
+ - plugin translated into many more languages
+ - plugin code refactored - much faster to start and display without any flashing effects
+ - code has been completely documented using doxygen: http://fossfreedom.github.com/coverart-browser/classes.html
+ - covers displayed using rhythmbox natural sort i.e. ascending numbers
+ - search filter matches upper & lower-case as well as ignoring characters such as accents
+ - display covers for play-queue/music library & playlists from within the coverart-view
+ - column header sort in track view
+ - revamped plugin preferences
+
 
 version 0.6 released Nov 30 2012
 
