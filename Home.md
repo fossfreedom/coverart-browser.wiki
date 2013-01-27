@@ -5,7 +5,7 @@ Welcome to the coverart-browser wiki!
 
 Browse your coverart albums in Rhythmbox v2.96 and later
 
-![Imgur](http://i.imgur.com/XM7KW.png)
+![Imgur](http://i.imgur.com/yXYmcOt.png)
 
  - https://github.com/fossfreedom/coverart-browser/wiki/How-the-plugin-works
  - https://github.com/fossfreedom/coverart-browser/wiki/How-to-find-great-coverart
