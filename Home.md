@@ -7,6 +7,8 @@ Browse your coverart albums in Rhythmbox v2.96 and later
 
 ![Imgur](http://i.imgur.com/XM7KW.png)
 
+ - https://github.com/fossfreedom/coverart-browser/wiki/How-to-find-great-coverart
+
 -----------
 
 ##Developing
