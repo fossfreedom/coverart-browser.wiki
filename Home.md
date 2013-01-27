@@ -57,6 +57,12 @@ We need you to help us translate the english text to your native language.
 
 Don't worry - it is easier that you think.
 
+Just visit:
+
+ - https://translations.launchpad.net/coverartbrowser
+
+Remember to set your preferred language and then just submit your translation.
+
 Instructions are in the file TRANSLATE_README. Post a link to the file as a new issue, or
 if you are feeling generous - fork and push a pull-request. Thanks!
 
