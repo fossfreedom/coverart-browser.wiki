@@ -25,10 +25,6 @@
 
 ![Imgur](http://i.imgur.com/1QEfH.png)
 
- - Open Coverart Browser from playlist, music queue or music library views
-
-![Imgur](http://i.imgur.com/i7rGj.png)
-
  - Right click to search for missing covers
 
 ![Imgur](http://i.imgur.com/QmHzi.png)
@@ -41,7 +37,7 @@
 
 ![Imgur](http://i.imgur.com/TFzgM.png)
 
- - Find additional coverart
+ - Find additional coverart using the power of Google
 
 ![Imgur](http://i.imgur.com/swQ7R.png)
 
@@ -53,27 +49,21 @@ Tailor the search for album covers:
 
 The cover-view accept images dropped from nautilus (for example) or URLs from the web.
 
- - Display Filter and sort options in left or right side of Rhythmbox
+ - Display mini-toolbar options in left, main-view or right side of Rhythmbox
 
-![Imgur](http://i.imgur.com/MDfCP.png)
+![Imgur](http://i.imgur.com/s8R3jOg.png)
 
- - Optional extra genre filter & new sort options by Favourite Rating and Album Year
+ - Various Sort options & Filters (Playlist, Genre & Decade
 
-![Imgur](http://i.imgur.com/xJIN9.png)
+![Imgur](http://i.imgur.com/lrhWFj4.png)
 
- - Rate whole albums & individual tracks to play your favourite albums & tracks from albums
-
-Rate your albums:
+ - Rate whole albums to play your favourite albums & tracks from albums
 
 ![Imgur](http://i.imgur.com/k0rTU.png)
 
-Rate your favourite tracks:
+Then use the Favourites Threshold in the plugin preferences...
 
-![Imgur](http://i.imgur.com/JWNVH.png)
-
-Then use the Favourites Threshold...
-
-![Imgur](http://i.imgur.com/SMyrL.png)
+![Imgur](http://i.imgur.com/XdzXfhc.png)
 
 ... to enable you to play your favourite albums and tracks in those albums:
 
@@ -82,20 +72,34 @@ Then use the Favourites Threshold...
 
 Lets say you have given some albums a rating - 5 stars, 4 stars, 3 stars etc.
 
-You select lots of albums - right click and chose "add to rated playlist" - only those albums that have a rating are added to the playlist.
+You select lots of albums - right click and choose "add favourites to playlist" - only those albums that have a favourite rating are added to the playlist.
 
 You can adjust this in the preferences - favourites threshold. If you set a threshold of - for example - 3 stars, then only albums rated 3 stars and higher are added.
 
 You can fine-tune this with individual tracks - lets say you have 10 tracks in an album. You like only 5 of them. Give the 5 tracks a rating. Then you can play, queue or add just those "favourite" tracks to a playlist.
 
 
- - Define your own preferences
+ - Define your own preferences - various general options
 
-![Imgur](http://i.imgur.com/rro0A.png)
+![Imgur](http://i.imgur.com/Q7xcYbZ.png)
+
+ - Define your own preferences - various cover display options
+
+![Imgur](http://i.imgur.com/wlxY4fu.png)
+
+ - Define your own preferences - various toolbar options
+
+![Imgur](http://i.imgur.com/4TMjuC5.png)
+
+ - Define your own preferences - various coverart search options
+
+![Imgur](http://i.imgur.com/nht5VLR.png)
 
  - Display the name and artist for covers
 
 ![Imgur](http://i.imgur.com/3xDfI.png)
+
+Configure the number of characters to display and whether to ellipsize long artist names/album names via the plugin preferences
 
  - Define your own Genre lookups
 
@@ -123,4 +127,3 @@ Remember to raise an issue on GitHub if you want your custom genres wrapped up i
  *Tip* - untick the default Cover Art Search plugin if you only want to force the search for embedded covers. 
 
  - icon-tooltip shows all the track artists for multi-artist albums
- - ... and a number of bug-fixes as well.
