@@ -103,25 +103,6 @@ You can fine-tune this with individual tracks - lets say you have 10 tracks in a
 
 Configure the number of characters to display and whether to ellipsize long artist names/album names via the plugin preferences
 
- - Define your own Genre lookups
-
-By default the plugin will try to match genres in your collection and display the correct genre-icon.  
-If you have custom genre names, then you can add them to the file `po/popups.xml`.
-
-You'll see in that file a section
-
-     <alt>
-     ...
-     </alt>
-     
-You can define a language specific alternative genre section like this:
-
-     <alt xml:lang='fr'>
-     ....
-     </alt>
-     
-Remember to raise an issue on GitHub if you want your custom genres wrapped up in the next release of this plugin
-
  - Find embedded covers
 
  New plugin (Edit - Plugins - CoverArt Embedded Cover Search).  When enabled, searches for cover images embedded in tracks within an album.
@@ -129,3 +110,50 @@ Remember to raise an issue on GitHub if you want your custom genres wrapped up i
  *Tip* - https://github.com/fossfreedom/coverart-browser/wiki/How-to-find-great-coverart
 
  - icon-tooltip shows all the track artists for multi-artist albums
+
+Define your own Genre lookups 
+
+By default the plugin will try to match genres in your collection and display the correct genre-icon.  There are 35 predefined genres :
+
+<table>
+    <tr>
+        <td>rock</td><td>country</td><td>pop</td><td>classical</td><td>world</td>
+    </tr>
+    <tr>
+        <td>bluegrass</td><td>oldies</td><td>holiday</td><td>comedy</td><td>spoken</td>
+    </tr>
+    <tr>
+        <td>jazz</td><td>blues</td><td>metal</td><td>karaoke</td><td>rap</td>
+    </tr>
+    <tr>
+        <td>ragtime</td><td>musical</td><td>dance</td><td>reggae</td><td>electronic</td>
+    </tr>
+    <tr>
+        <td>soundtrack</td><td>latin</td><td>alternative</td><td>disco</td><td>folk</td>
+    </tr>
+    <tr>
+        <td>gospel</td><td>experimental</td><td>new age</td><td>opera</td><td>anime</td>
+    </tr>
+    <tr>
+        <td>soul</td><td>workout</td><td>easy listening</td><td>hip-hop</td><td>children</td>           
+    </tr>
+</table>
+
+When a genre is unknown and unrecognized, the plugin will display an headset as the default icon.
+
+Should you wish to add additional genres or to change the icons associated to them, you can do it with the alternate genre editor feature provided in the toolbar tab of the preference screen.
+
+
+
+To add a custom icon, click on the “Load New Icon button”. This will bring a screen where you  can select the icon of your choise.  The recommended resolution for the icon is 128 pixels by 128 pixels.
+
+
+
+Once the icon is loaded, it is now available for selection in the icon drop down list:
+
+
+The next step is to define the alternate name for this icon and to select the icon.  Once it is done, click on the “Save Changes” button located to the right of the icon drop down button.
+
+
+Close and enjoy the new look!
+
