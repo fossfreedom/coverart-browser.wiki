@@ -111,7 +111,7 @@ Configure the number of characters to display and whether to ellipsize long arti
 
  - icon-tooltip shows all the track artists for multi-artist albums
 
-Define your own Genre lookups 
+ - Define your own Genre lookups 
 
 By default the plugin will try to match genres in your collection and display the correct genre-icon.  There are 35 predefined genres :
 
@@ -141,19 +141,24 @@ By default the plugin will try to match genres in your collection and display th
 
 When a genre is unknown and unrecognized, the plugin will display an headset as the default icon.
 
+![Imgur](http://i.imgur.com/4N5dYFG.png)
+
 Should you wish to add additional genres or to change the icons associated to them, you can do it with the alternate genre editor feature provided in the toolbar tab of the preference screen.
 
-
+![Imgur](http://i.imgur.com/XpsybPb.png)
 
 To add a custom icon, click on the “Load New Icon button”. This will bring a screen where you  can select the icon of your choise.  The recommended resolution for the icon is 128 pixels by 128 pixels.
 
-
+![Imgur](http://i.imgur.com/T6WNm1d.png)
 
 Once the icon is loaded, it is now available for selection in the icon drop down list:
 
+![Imgur](http://i.imgur.com/zTgk5OR.png)
 
 The next step is to define the alternate name for this icon and to select the icon.  Once it is done, click on the “Save Changes” button located to the right of the icon drop down button.
 
+![Imgur](http://i.imgur.com/b1yBgt7.png)
 
 Close and enjoy the new look!
 
+![Imgur](http://i.imgur.com/Wp57kso.png)
