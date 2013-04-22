@@ -147,7 +147,7 @@ Should you wish to add additional genres or to change the icons associated to th
 
 ![Imgur](http://i.imgur.com/XpsybPb.png)
 
-To add a custom icon, click on the “Load New Icon button”. This will bring a screen where you  can select the icon of your choise.  The recommended resolution for the icon is 128 pixels by 128 pixels.
+To add a custom icon, click on the “Load New Icon button”. This will bring a screen where you  can select the icon of your choice.  The recommended resolution for the icon is 128 pixels by 128 pixels.
 
 ![Imgur](http://i.imgur.com/T6WNm1d.png)
 
