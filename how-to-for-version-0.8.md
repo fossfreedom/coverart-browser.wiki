@@ -4,7 +4,7 @@
  - Albums are displayed as clickable buttons containing their album cover
  - Right click menu option to play, queue & search for coverart for an album.
 
-![Imgur](http://i.imgur.com/cGUTr.png)
+![Imgur](http://i.imgur.com/kDOryTN.png)
 
  - multi-select albums to play, queue, add to playlists, search for covers and edit properties
 
@@ -16,10 +16,6 @@
 
 *hint* - Select multiple albums - change both the album name and album artist and all the tracks for 
   the selected albums will be combined under one album.
-
- - locale support has been added to display text in your native language.
-
-**HELP WANTED** - We need your help to translate - please help out! (see below)
 
  - Filter your albums
 
@@ -36,6 +32,18 @@
  - Display tracks for an album
 
 ![Imgur](http://i.imgur.com/TFzgM.png)
+
+ - Export albums and embed coverart
+
+![embed](http://i.imgur.com/ZEK21kH.png)
+
+![embed2](http://i.imgur.com/KGBRBvq.png)
+
+This will save the album tracks in the folder location requested and each track in the album will have the coverart embedded in them.  This is useful for phones where the coverart is not found by an external coverart provider.
+
+ - Drag and drop albums onto 
+
+Click and drag the album onto your phone/playlist or your favourite file-manager
 
  - Find additional coverart using the power of Google
 
@@ -92,10 +100,6 @@ You can fine-tune this with individual tracks - lets say you have 10 tracks in a
  - Define your own preferences - various toolbar options
 
 ![Imgur](http://i.imgur.com/4TMjuC5.png)
-
- - Define your own preferences - various coverart search options
-
-![Imgur](http://i.imgur.com/nht5VLR.png)
 
  - Display the name and artist for covers
 
