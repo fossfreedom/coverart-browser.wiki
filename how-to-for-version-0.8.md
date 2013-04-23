@@ -88,6 +88,17 @@ You can adjust this in the preferences - favourites threshold. If you set a thre
 
 You can fine-tune this with individual tracks - lets say you have 10 tracks in an album. You like only 5 of them. Give the 5 tracks a rating. Then you can play, queue or add just those "favourite" tracks to a playlist.
 
+ - Support of other plugins
+
+![Imgur](http://i.imgur.com/yxxjsF4.png)
+
+The plugin supports various third-party plugins if they are installed and enabled.
+
+Plugins supported are:
+
+OpenContainingFolder, SendFirst, Send Track, LastFMExtension - Fingerprinter, FileOrganizer, lLyrics, WikipediaSearch
+
+N.B. if NOT using my PPA then ensure you have the very latest version of the plugins installed.
 
  - Define your own preferences - various general options
 
