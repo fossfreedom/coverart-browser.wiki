@@ -41,7 +41,7 @@
 
 This will save the album tracks in the folder location requested and each track in the album will have the coverart embedded in them.  This is useful for phones where the coverart is not found by an external coverart provider.
 
- - Drag and drop albums onto 
+ - Drag and drop albums:
 
 Click and drag the album onto your phone/playlist or your favourite file-manager
 
@@ -110,7 +110,9 @@ N.B. if NOT using my PPA then ensure you have the very latest version of the plu
 
  - Define your own preferences - various toolbar options
 
-![Imgur](http://i.imgur.com/4TMjuC5.png)
+![Imgur](http://i.imgur.com/fgubOnj.png)
+
+**three themes are available**
 
  - Display the name and artist for covers
 
