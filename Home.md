@@ -1,9 +1,9 @@
-coverart-browser v0.7
+coverart-browser
 ================
 
 Welcome to the coverart-browser wiki!
 
-Browse your coverart albums in Rhythmbox v2.96 and later
+Browse your coverart albums in Rhythmbox v2.96 - v2.98
 
 ![Imgur](http://i.imgur.com/yXYmcOt.png)
 
@@ -21,35 +21,9 @@ Please look at our Doxygen documented code structure
 
 *How to install:*
 
-1. install *git*
-N.B. for debian based distros - `sudo apt-get install git`
-2. install the package *gettext*
-N.B. for debian based distros - `sudo apt-get install gettext`
-3. install the package *python-mako*
-N.B. for debian based distros - `sudo apt-get install python-mako`
+Please read the README file for the latest instructions 
 
-<pre>
-rm -rf ~/.local/share/rhythmbox/plugins/coverart_browser
-git clone https://github.com/fossfreedom/coverart-browser.git
-cd coverart-browser
-sh ./install.sh
-</pre>
-
-*For Ubuntu 12.04 & 12.10:*
-
-This is now available in my rhythmbox PPA - installation instructions in this AskUbuntu Q&A:
-
-http://askubuntu.com/questions/147942/how-do-i-install-third-party-rhythmbox-plugins
-
-**IMPORTANT NOTE**
-
-For Ubuntu 12.04 users that have upgraded to Rhythmbox v2.98 using the webupd8 PPA, this version 
-of rhythmbox crashes when used with python plugins such as coverart-browser and replaygain.
-
-It is strongly recommended that you either upgrade to 12.10 where v2.98 works great, or 
-downgrade to v2.96 or v2.97 as per:
- - http://askubuntu.com/questions/201093/how-do-i-downgrade-rhythmbox-v2-98
-
+ - https://github.com/fossfreedom/coverart-browser
 
 **Please help out with translating**
 
@@ -63,18 +37,6 @@ Just visit:
 
 Remember to set your preferred language and then just submit your translation.
 
-Instructions are in the file TRANSLATE_README. Post a link to the file as a new issue, or
-if you are feeling generous - fork and push a pull-request. Thanks!
-
-If they look scary - just email me (foss dot freedom at gmail dot com) and I'll send you the 
-file that needs to be translated - it is less than 20 text strings so it should only take a
-few minutes.
-
-When emailing - tell me your locale & language.  You can find these by typing:
-
-    echo $LANG
-    echo $LANGUAGE
-
 -------
 
 Authors:
@@ -82,14 +44,6 @@ Authors:
 The authors of this plugin are fossfreedom <foss.freedom@gmail.com>, Agustín Carrasco <asermax@gmail.com>
 
 -------
-
-
-Credits:
-
- - thanks to Luqman Aden <laden@uwaterloo.ca> for the coverart-search plugin which our cover-search pane is based upon
- - thanks to Canonical for the Star widget which the ratings capabilities use
- - our Translators: Launchpad Translation team, jrbastien (fr_CA), asermax (es), mateuswetah (pt_BR), jrbastien & lannic (fr.po)
- - Button Icons - jrbastien for the new iconset
 
  Licenses:
 
