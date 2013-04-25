@@ -1,6 +1,6 @@
 # version history
 
-version 0.8 Apr 27 2013
+version 0.8 Apr 24 2013
 
  - Export whole albums and embed coverart in the album tracks so that (where required) phones/tablets can display coverart correctly
  - Drag & Drop CoverArt icons onto playlists and sources (such as a phone) so that all tracks for an album are added
