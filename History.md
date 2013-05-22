@@ -1,5 +1,8 @@
 # version history
 
+version 0.8.1 May 22 2013
+ - updated translations from the launchpad team
+
 version 0.8 Apr 24 2013
 
  - Export whole albums and embed coverart in the album tracks so that (where required) phones/tablets can display coverart correctly
