@@ -1,5 +1,8 @@
 # version history
 
+version 0.8.2 June 22 2013
+ - updated translations from the launchpad team + fix for issue#188
+
 version 0.8.1 May 22 2013
  - updated translations from the launchpad team
 
