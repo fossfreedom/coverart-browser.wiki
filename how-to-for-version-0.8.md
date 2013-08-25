@@ -1,6 +1,6 @@
-# How the plugin works (page in preparation for v0.8 release)
+# How the plugin works 
 
-- Click the new CoverArt source button (left hand side of screen)
+ - Click the new CoverArt source button (left hand side of screen)
  - Albums are displayed as clickable buttons containing their album cover
  - Right click menu option to play, queue & search for coverart for an album.
 
