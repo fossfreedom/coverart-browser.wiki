@@ -3,10 +3,11 @@ coverart-browser
 
 Welcome to the coverart-browser wiki!
 
-Browse your coverart albums in Rhythmbox v2.96 - v2.98
+Browse your coverart albums in Rhythmbox v2.96 - v3.0
 
 ![Imgur](http://i.imgur.com/ke8ashg.png)
 
+ - https://github.com/fossfreedom/coverart-browser/wiki/Screenshots
  - https://github.com/fossfreedom/coverart-browser/wiki/How-the-plugin-works
  - https://github.com/fossfreedom/coverart-browser/wiki/How-to-find-great-coverart
  - https://github.com/fossfreedom/coverart-browser/wiki/History
