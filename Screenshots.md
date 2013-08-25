@@ -1,6 +1,10 @@
+![pic](http://i.imgur.com/DNGS9FY.png)
+
+Tile-view, shadow, padding and spacing set to 2, Display Album info, ellipsize labels
+
 ![pic](http://i.imgur.com/IQF6NmX.png)
 
-Tile-view, no shadow, padding and spacing set to 1
+Tile-view, no shadow, padding and spacing set to 1, Size 180
 
 ![pic](http://i.imgur.com/UuXDNiB.png)
 
