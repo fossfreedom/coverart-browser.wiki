@@ -1,4 +1,4 @@
-# How the plugin works 
+## How the plugin works 
 
  - Click the new CoverArt source button (left hand side of screen)
  - Albums are displayed as clickable buttons containing their album cover
