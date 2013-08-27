@@ -1,5 +1,19 @@
 # version history
 
+version 0.9 Aug 27 2013
+ - New views as described below: https://github.com/fossfreedom/coverart-browser/wiki/Screenshots
+ - Advance options to control the icon-view spacing and selection padding - this can give a very different look to the plugin
+ - Added support for compatibility for RB2.99
+ - Added support for python3 for the upcoming RB3.0
+ - New Coverflow view together with options to display new view in three different ways
+ - Toggle buttons to switch view as well as new Properties button
+ - Access preferences for both Search and Browswer plugins via Properties button
+ - Play random albums from your current playlist & search filters
+ - Quick filter track artists via Properties button
+ - Track view can be toggled automatically on click as well as configured to manually open
+ - Translated into 21 languages and locales
+ - for developers - doxygen documentation: http://fossfreedom.github.io/coverart-browser/classes.html
+
 version 0.8.2 June 22 2013
  - updated translations from the launchpad team + fix for issue#188
 
