@@ -1,4 +1,4 @@
-## How the plugin works (in preparation for v0.9 release)
+## How the plugin works
 
  - Click the new CoverArt source button (left hand side of screen)
  - Albums are displayed as clickable buttons containing their album cover
@@ -6,9 +6,21 @@
 
 ![Imgur](http://i.imgur.com/kDOryTN.png)
 
+ - Choose to display using flow-view
+
+![Imgur](http://i.imgur.com/sHClN0b.png)
+
  - multi-select albums to play, queue, add to playlists, search for covers and edit properties
 
 ![Imgur](http://i.imgur.com/Od0Bc.png)
+
+ - Play random albums (or just your favourites) from the current filtered list
+
+![Imgur](http://i.imgur.com/DheehUY.png)
+
+ - Use Quick Artist Filter to narrow your albums
+
+![Imgur](http://i.imgur.com/xtAJEJm.png)
 
  - Right click to see and edit the properties for an album:
 
@@ -21,9 +33,9 @@
 
 ![Imgur](http://i.imgur.com/1QEfH.png)
 
- - Right click to search for missing covers
+ - search for all missing covers
 
-![Imgur](http://i.imgur.com/QmHzi.png)
+![Imgur](http://i.imgur.com/YQSOU7o.png)
 
  - Right click to add albums or tracks to Playlists
 
@@ -100,13 +112,21 @@ OpenContainingFolder, SendFirst, Send Track, LastFMExtension - Fingerprinter, Fi
 
 N.B. if NOT using my PPA then ensure you have the very latest version of the plugins installed.
 
+ - Define your own preferences:
+
+![Imgur](http://i.imgur.com/coHCZLR.png)
+
  - Define your own preferences - various general options
 
-![Imgur](http://i.imgur.com/Q7xcYbZ.png)
+![Imgur](http://i.imgur.com/uSU32TV.png)
 
- - Define your own preferences - various cover display options
+ - Define your own preferences - various tile display options
 
-![Imgur](http://i.imgur.com/wlxY4fu.png)
+![Imgur](http://i.imgur.com/Q3oI5zd.png)
+
+ - Define your own preferences - various flow display options
+
+![Imgur](http://i.imgur.com/JNNfRGw.png)
 
  - Define your own preferences - various toolbar options
 
