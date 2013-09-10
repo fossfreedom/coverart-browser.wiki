@@ -43,5 +43,9 @@ rm -rf ~/.cache/rhythmbox
 
 This will remove all cached covers & ratings - so you'll need to reload this afterwards and redo ratings.
 
+ - If the above doesnt work then use *dima* answer here to reset your rhythmbox gsettings:
+
+http://askubuntu.com/a/271950/14356
+
  - if this doesnt work then try removing both the cache above and both xml files in `~/.local/share/rhythmbox/` - Note this will effectively reset rhythmbox - you'll need to reimport your music again
 
