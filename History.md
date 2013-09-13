@@ -1,5 +1,9 @@
 # version history
 
+version 0.9.1 Sep 13 2013
+ - bug fix #214 - non display of album-info on restart of rhythmbox
+ - latest translations from launchpad
+
 version 0.9 Aug 27 2013
  - New views as described below: https://github.com/fossfreedom/coverart-browser/wiki/Screenshots
  - Advance options to control the icon-view spacing and selection padding - this can give a very different look to the plugin
