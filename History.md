@@ -1,5 +1,8 @@
 # version history
 
+version 0.9.2  Nov 9 2013
+ - latest translations from launchpad
+
 version 0.9.1 Sep 13 2013
  - bug fix #214 - non display of album-info on restart of rhythmbox
  - latest translations from launchpad
