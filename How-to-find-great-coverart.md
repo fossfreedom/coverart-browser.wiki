@@ -22,7 +22,7 @@ This is our recommendation to find coverart quickly - follow the recommended ord
 
  - Search for covers from the providers chosen
  
-![search](http://i.imgur.com/AWFsKyI.png)
+![Imgur](http://i.imgur.com/YQSOU7o.png)
 
 Note - you can also use a great music tag editor such as *EasyTag* to add pictures to your music.  You should add pictures to the *Front* tag - you need only add pictures to one track in an album, not all tracks.
 
