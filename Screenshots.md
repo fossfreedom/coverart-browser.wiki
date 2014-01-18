@@ -1,3 +1,11 @@
+![Imgur](http://i.imgur.com/YoEQ8fc.png)
+
+Tile-view, Display Album info within cover, padding and spacing set to 1
+
+![Imgur](http://i.imgur.com/KJnOD1G.png)
+
+Artist View
+
 ![pic](http://i.imgur.com/DNGS9FY.png)
 
 Tile-view, shadow, padding and spacing set to 2, Display Album info, ellipsize labels
