@@ -1,5 +1,3 @@
-In preparation
-
 ## How the plugin works
 
  - Click the new CoverArt source button (left hand side of screen)
@@ -12,6 +10,10 @@ In preparation
 
 ![Imgur](http://i.imgur.com/CYF4Xkh.png)
 
+ - Choose to display using Artist-View
+
+![Imgur](http://i.imgur.com/L0C2LW5.png)
+
  - multi-select albums to play, queue, add to playlists, search for covers and edit properties
 
 ![Imgur](http://i.imgur.com/zsGsi9W.png)
@@ -23,12 +25,6 @@ In preparation
  - Use Quick Artist Filter to narrow your albums
 
 ![Imgur](http://i.imgur.com/xtAJEJm.png)
-
- - Switch to favourites mode
-
-![Imgur](http://i.imgur.com/jyZSJ0W.png)
-
-When favourites mode is invoked, all play & queue album menus use the favourite ratings value for the album to decide if the album should be played/queued.
 
  - Right click to see and edit the properties for an album:
 
@@ -47,7 +43,7 @@ When favourites mode is invoked, all play & queue album menus use the favourite 
 
  - Right click to add albums or tracks to Playlists
 
-![Imgur](http://i.imgur.com/gN6Xd.png)
+![Imgur](http://i.imgur.com/KVpLsua.png)
 
  - Display tracks for an album
 
@@ -55,11 +51,13 @@ When favourites mode is invoked, all play & queue album menus use the favourite 
 
  - Export albums and embed coverart
 
-![embed](http://i.imgur.com/ZEK21kH.png)
+![embed](http://i.imgur.com/lNsiYo3.png)
 
-![embed2](http://i.imgur.com/KGBRBvq.png)
+![embed2](http://i.imgur.com/v3R54wx.png)
 
-This will save the album tracks in the folder location requested and each track in the album will have the coverart embedded in them.  This is useful for phones where the coverart is not found by an external coverart provider.
+The options shown ... this will save the album tracks in the folder location requested and each track in the album will have the coverart embedded in them. At the same time, the tracks are automatically converted to MP3 format and all embedded coverart is reduced to the given size. 
+
+This is useful for phones where the coverart is not found by an external coverart provider.
 
  - Drag and drop albums:
 
@@ -95,14 +93,15 @@ Then use the Favourites Threshold in the plugin preferences...
 
 ![Imgur](http://i.imgur.com/XdzXfhc.png)
 
-... to enable you to play your favourite albums and tracks in those albums:
+... to enable you to play your favourite albums and tracks in those albums.
 
-![Imgur](http://i.imgur.com/0fnzv.png)
+![Imgur](http://i.imgur.com/jyZSJ0W.png)
 
+When favourites mode is invoked, all play & queue album menus use the favourite ratings value for the album to decide if the album should be played/queued.
 
 Lets say you have given some albums a rating - 5 stars, 4 stars, 3 stars etc.
 
-You select lots of albums - right click and choose "add favourites to playlist" - only those albums that have a favourite rating are added to the playlist.
+You select lots of albums, use favourites mode and then right click and choose "add to playlist" - only those albums that have a favourite rating are added to the playlist.
 
 You can adjust this in the preferences - favourites threshold. If you set a threshold of - for example - 3 stars, then only albums rated 3 stars and higher are added.
 
@@ -116,7 +115,7 @@ The plugin supports various third-party plugins if they are installed and enable
 
 Plugins supported are:
 
-OpenContainingFolder, SendFirst, Send Track, LastFMExtension - Fingerprinter, FileOrganizer, lLyrics, WikipediaSearch
+OpenContainingFolder, SendFirst, Send Track, LastFMExtension - Fingerprinter, FileOrganizer, lLyrics, WikipediaSearch & Repeat One Song
 
 N.B. if NOT using my PPA then ensure you have the very latest version of the plugins installed.
 
@@ -130,7 +129,7 @@ N.B. if NOT using my PPA then ensure you have the very latest version of the plu
 
  - Define your own preferences - various tile display options
 
-![Imgur](http://i.imgur.com/Q3oI5zd.png)
+![Imgur](http://i.imgur.com/MPIPBuw.png)
 
  - Define your own preferences - various flow display options
 
@@ -140,7 +139,7 @@ N.B. if NOT using my PPA then ensure you have the very latest version of the plu
 
 ![Imgur](http://i.imgur.com/fgubOnj.png)
 
-**three themes are available**
+**four themes are available**
 
  - Display the name and artist for covers
 
