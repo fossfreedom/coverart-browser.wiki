@@ -6,23 +6,29 @@ In preparation
  - Albums are displayed as clickable buttons containing their album cover
  - Right click menu option to play, queue & search for coverart for an album.
 
-![Imgur](http://i.imgur.com/kDOryTN.png)
+![Imgur](http://i.imgur.com/KVpLsua.png)
 
  - Choose to display using flow-view
 
-![Imgur](http://i.imgur.com/sHClN0b.png)
+![Imgur](http://i.imgur.com/CYF4Xkh.png)
 
  - multi-select albums to play, queue, add to playlists, search for covers and edit properties
 
-![Imgur](http://i.imgur.com/Od0Bc.png)
+![Imgur](http://i.imgur.com/zsGsi9W.png)
 
- - Play random albums (or just your favourites) from the current filtered list
+ - Play random albums from the current filtered list
 
-![Imgur](http://i.imgur.com/DheehUY.png)
+![Imgur](http://i.imgur.com/3JeAaq1.png)
 
  - Use Quick Artist Filter to narrow your albums
 
 ![Imgur](http://i.imgur.com/xtAJEJm.png)
+
+ - Switch to favourites mode
+
+![Imgur](http://i.imgur.com/jyZSJ0W.png)
+
+When favourites mode is invoked, all play & queue album menus use the favourite ratings value for the album to decide if the album should be played/queued.
 
  - Right click to see and edit the properties for an album:
 
