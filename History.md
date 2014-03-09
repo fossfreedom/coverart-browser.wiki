@@ -1,5 +1,14 @@
 # version history
 
+version 1.1 Mar 08 2014
+
+ - This is primarily a bug-fix release
+ - fix for right-click playlist support for Ubuntu 14.04
+ - check if lastfm plugin is activated correctly implemented for artist-view
+ - fix for "shudder" in artist-view for RB2.99
+ - latest translations from Launchpad
+ - corrected wrong column header for ArtistView
+
 version 1.0 Jan 25 2014
 
  - single click play for O/S's using GTK+3.6 or later for Tile-view
