@@ -12,20 +12,22 @@ If that doesnt work then try the following
 
 <pre>
 rm -rf ~/.local/share/rhythmbox/plugins/coverart_browser
+rm -rf ~/.local/share/rhythmbox/plugins/coverart_search_providers
 nautilus ~/.local/share/rhythmbox/plugins
 </pre>
 
-check through nautilus that there are no similar coverart-browser plugins installed.
+check through nautilus that there are no similar coverart-browser or coverart-search-providers plugins installed.
 
 Check if you have installed the deb package previously i.e.
 
 <pre>
 sudo apt-get purge rhythmbox-plugin-coverart-browser
+sudo apt-get purge rhythmbox-plugin-coverart-search
 nautilus /usr/lib/rhythmbox/plugins/
 nautilus /usr/share/rhythmbox/plugins
 </pre>
 
-Again - check if there are any similar coverart-browser folder names
+Again - check if there are any similar coverart-browser & coverart-search folder names
 
 re-install the plugin
 
