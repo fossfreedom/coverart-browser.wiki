@@ -34,8 +34,6 @@ To use LastFM you need to enable the LastFM plugin and also need to login to las
 
 ![lastfm](http://i.imgur.com/g5ueDsx.png)
 
-![search](http://i.imgur.com/AWFsKyI.png)
-
  - Then use the power of Google to find those last remaining covers
  
  ![Imgur](http://i.imgur.com/swQ7R.png)
