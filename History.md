@@ -2,7 +2,7 @@
 
 version 2.0 Jul 17 2014
 
-- Compact & Full track view toggle option:
+ - Compact & Full track view toggle option:
     1. Compact: fixed track view showing the key album track fields & ratings together with an enlarged album cover
     1. Full: Standard track view configurable via the preferences window
  - Smart continuous playlist: Play Similar Artists as recommended by EchoNest
