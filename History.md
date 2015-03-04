@@ -1,5 +1,26 @@
 # version history
 
+version 2.1 Mar 04 2015
+
+ - Allow switching between coverart-browser and the coverart-playlist sources via picture buttons on each source
+ - tighter integration with Rhythmbox - addition of select and play using Rhythmbox's own toolbar play button 
+ - Support the [alternative-toolbar](https://github.com/fossfreedom/alternative-toolbar) capability to hide/show the coverart-toolbar
+ - Support for GTK 3.14
+ - Support for the upcoming release of Rhythmbox (3.2?)
+ - Single click icon display position changes consistently depending upon the cover-tile style (shadow/no shadow etc.)
+ - view/zoom/save the chosen cover - hover over the coverart on the track pane to reveal
+ - coverart information in tile-view can be now left/centre & right aligned
+ - Double click track & cover pane handle to open full height or to close
+ - Play Next (album)- add the selected album(s) to be the next album after the current playing album
+ - Play Next (track)- add the selected track(s) to be the next track after the current playing track
+ - Track Artist and Artist Information Panes can be opened and closed via double-click of the pane-handle
+ - Bottom Track & Cover Pane has more space - the expander & label has been removed
+ - Tidied display - visible pane handles disappear after the plugin has been run 5 times 
+ - Add ability to resize Icon-view with CTRL+mouse wheel scroll 
+ - Translated into 25 languages and locales
+ - for developers - doxygen documentation: http://fossfreedom.github.io/coverart-browser/classes.html
+
+
 version 2.0 Jul 17 2014
 
  - Compact & Full track view toggle option:
