@@ -1,5 +1,9 @@
 # version history
 
+version 2.1.1 Oct 26 2015
+
+ - translation updates
+
 version 2.1 Mar 04 2015
 
  - Allow switching between coverart-browser and the coverart-playlist sources via picture buttons on each source
