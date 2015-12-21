@@ -34,6 +34,8 @@ To use LastFM you need to enable the LastFM plugin and also need to login to las
 
 ![lastfm](http://i.imgur.com/g5ueDsx.png)
 
+EDIT 21 Dec 2015 - Google has changed the API - the last bit below no longer works.  Instead use your favourite browser, search for an image of the album or artist and then drag-and-drop from the browser onto the album/artist cover
+
  - Then use the power of Google to find those last remaining covers
  
  ![Imgur](http://i.imgur.com/swQ7R.png)
