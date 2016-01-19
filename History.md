@@ -1,5 +1,10 @@
 # version history
 
+version 2.1.2 Jan 19 2016
+
+ - translation updates
+ - add missing dependency to README
+
 version 2.1.1 Oct 26 2015
 
  - translation updates
